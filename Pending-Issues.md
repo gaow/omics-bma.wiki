@@ -1,5 +1,6 @@
 # TODO
 
+* Write up the page for concepts covering all the formula
 *  Create and ensure unit tests pass
 *  Implement mash priors
 *  Fixes on deepdish
