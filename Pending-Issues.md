@@ -1,19 +1,19 @@
 # TODO
-*  Consolidate output and clean up the interface somewhat
- *  Allow append mode in deepdish.io.save().
-*  Create and insure unit tests pass
-*  Implement penalty to null model
+
+*  Create and ensure unit tests pass
 *  Implement mash priors
 *  Fixes on deepdish
  *  Fix compression type and level for pandas interface via deepdish. Currently these options are ignored.
 *  Properly implement input with summary statistics
  *  Customized priors
- *  Possibly the correct \hat{V} calculations
-*  Refactor codes, move away from snakemake
- *  Possibly use the same md5 check as used with dsc
+ *  Possibly the correct \hat{V} calculations (need to write out the equations)
 *  Completely implement input parameter check
  *  e.g. when sumstats is used, error=ulvr, analys=sep and no permutation
-*  Fix Issue 2
-*  Fix Issues 3 and 4 the exception handling.
-*  Fix Issue 6
+*  Fix Issue 1 and 2
 *  Implement recursive parser in dict2map() function
+
+# Done
+*  Implement penalty to null model
+*  Consolidate output and clean up the interface somewhat
+ *  Allow append mode in deepdish.io.save().
+*  Refactor codes, move away from snakemake
